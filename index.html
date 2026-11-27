@@ -7,38 +7,64 @@
   <meta name="description" content="Shaun Mathew's personal homepage">
   <link href="index.css" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
   <script src="index.js" defer></script>
 </head>
 
 <body>
-  <div class="introduction">
-    <h1>Hi! I'm Shaun Mathew</h1>
-    <p> I am a Student at the Downingtown STEM Academy, and I love building things! </p>
-  </div>
-  <div class="tabPick">
-    <button onclick="selectTab('projectsList')">My Projects List</button>
-    <button onclick="selectTab('favoritesList')">My Favorite Things List</button>
-  </div>
-  <div class="tab" id="projectsList">
-    <a href="https://github.com/SpeedSlicer/DittoRSS">Ditto RSS Client</a>
-    <a href="https://github.com/Admanatine/Herz">Herz Minecraft Package Manager</a>
-    <a href="https://github.com/SpeedSlicer/ScoutingPredictor">Scouting Predictor App</a>
-    <a href="https://tuffclient.com/">Tuff Client</a>
-    <a href="https://github.com/zumbiepig/Starlike-Client">Starlike Client</a>
-    <a href="https://github.com/SpeedSlicer2/System-Verilog-Testing">Hack CPU</a>
-    <a href="https://github.com/SpeedSlicer/JAB">Just Another Blade Dungeon Server Software</a>
-    <a href="https://speedslicer.itch.io/">Couple of bad games</a>
-    <a href="https://github.com/SpeedSlicer/PolarCLIConvertor/">Polar CLI Convertor</a>
-  </div>
-  <div class="tab" id="favoritesList" unselected>
-    <p>Favorite Food: <strawberries>Strawberries</strawberries></p>
-    <p>Favorite Color: <green> Green </green></p>
-    <p>Favorite thing to watch: <a href="https://www.youtube.com/user/SaturdayNightLive">
-      <img class="sentence-image"
-          src="https://upload.wikimedia.org/wikipedia/commons/4/46/Saturday_Night_Live_2024.svg" alt="SaturdayNightLive"></a></p>
-    <p>Favorite Person: Tanvi</p>
+  <div class="site-container">
+    <div class="quick-info">
+      <img class="pfp" src="https://avatars.githubusercontent.com/u/143555953?s=96&v=4" alt="Shaun Mathew's Avatar"
+        class="avatar">
+      <div class="linktree">
+        <h4>Shaun Mathew</h4>
+        <div class="tree-element">
+          <a href="https://github.com/SpeedSlicer">Github 1</a>
+          <a href="https://github.com/SpeedSlicer2">Github 2</a>
+        </div>
+        <div class="tree-element">
+          <a href="https://speedslicer.dev/">Personal Website</a>
+        </div>
+      </div>
+    </div>
+    <div class="ball">
+      <div class="introduction">
+        <h1>Hi! I'm Shaun Mathew</h1>
+        <p> I am a Student at the <a href="https://st.dasd.org/">Downingtown STEM Academy</a>, and I love building
+          things! </p>
+        <p> As you can tell, I'm not the greatest web developer</p>
+      </div>
+      <div class="tabPick">
+        <button class="tabButton" onclick="selectTab('projectsList')">My Projects List</button>
+        <button class="tabButton" onclick="selectTab('favoritesList')">My Favorite Things List</button>
+      </div>
+      <div class="tab" id="projectsList">
+        <a href="https://github.com/SpeedSlicer/DittoRSS">Ditto RSS Client</a>
+        <a href="https://github.com/Admanatine/Herz">Herz MCPCKG Manager</a>
+        <a href="https://github.com/SpeedSlicer/ScoutingPredictor">Scouting Predictor App</a>
+        <a href="https://tuffclient.com/">Tuff Client</a>
+        <a href="https://github.com/zumbiepig/Starlike-Client">Starlike Client</a>
+        <a href="https://github.com/SpeedSlicer2/System-Verilog-Testing">Hack CPU</a>
+        <a href="https://github.com/SpeedSlicer/JAB">Just Another Blade Dungeon Server Software</a>
+        <a href="https://speedslicer.itch.io/">Couple of bad games</a>
+        <a href="https://github.com/SpeedSlicer/PolarCLIConvertor/">Polar CLI Convertor</a>
+      </div>
+      <div class="tab" id="favoritesList" unselected>
+        <h3>My Favorite Things</h3>
+        <p>Favorite Food: <strawberries>Strawberries</strawberries>
+        </p>
+        <p>Favorite Color: <green> Green </green>
+        </p>
+        <p>Favorite thing to watch: <a href="https://www.youtube.com/user/SaturdayNightLive">
+            <img class="sentence-image"
+              src="https://upload.wikimedia.org/wikipedia/commons/4/46/Saturday_Night_Live_2024.svg"
+              alt="SaturdayNightLive"></a></p>
+        <p>Favorite Person: Tanvi</p>
+      </div>
+    </div>
   </div>
 </body>
 

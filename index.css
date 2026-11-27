@@ -1,15 +1,70 @@
 * {
     font-family: "Roboto", sans-serif;
 }
-.tab {
+.site-container {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+.quick-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 50vw;
+    border: 0.1em;
+    border-style: solid;
+    border-radius: 20px;
+    background-color: azure;
+    height: 20vh;
+}
+.linktree {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 6.5vw;
+}
+.tree-element {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.tree-element > a {
+    margin-left: 1vw;
+    text-decoration: none;
+}
+.pfp {
+    margin-left: 1vw;
+    height: 50%;
+}
+.ball {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60vw;
+    height: 80vh;   
+    border: 0.1em;
+    border-style: solid;
+    border-radius: 20px;
+    background-color: azure;
+}
+
+.tab {
+    display: flex;
+    overflow: auto;
+    flex-direction: column;
+    align-items: center;
     border: 10;
     border-color: black;
-    border-style: dashed
+    border-style: solid;
+    width: 50vw;
+    margin-bottom: 5vh;
+    border-radius: 20px;
+    height: 40vh;
+    background-color: white;
 }
+
 .tabPick {
     display: flex;
     flex-direction: row;
@@ -20,14 +75,23 @@
     display: none;
 }
 
+.tabButton {
+    border-style: dotted;
+    border: black;
+    border-width: 5 px;
+    width: 20vw;
+    margin: 1vw;
+}
 #projectsList > a {
     color: rgb(0, 0, 0);
     background-color: aliceblue;
-    align-items: center;
-    align-content: center;
-    height: 2.2em;
+    height: 1.2em;
+    margin: 0.2em;
     text-decoration: none;
-    margin: 0.8em;
+    border-color: black;
+    border-style: solid;
+    border-radius: 0.3em;
+    border-width: 0.05em;
 }
 #projectsList > a:hover{
     background-color: rgb(216, 237, 255);
@@ -44,7 +108,6 @@
     font-family: "BBH Bogle", sans-serif;
     font-style: normal;
 }
-
 green {
     color: green;
 }
