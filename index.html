@@ -1,79 +1,45 @@
-
 <!doctype html>
-<html>
-  <head>
-    <title>SM</title>
-    <link rel="stylesheet" href="https://unpkg.com/7.css">
-  </head>
-  <body>
-    <img src="https://avatars.githubusercontent.com/u/143555953?s=96&v=4" alt="SM" width="96" height="96" />
-    <div role="tooltip">Hello Human!</div>
-    <div role="tooltip">Gods, I forgot you're probably here to get an introduction to myself</div>
-    <div role="tooltip">I'm Shaun, and I like food, programming, and messing around with my friends</div>
-    <div role="tooltip">Anyways, check out these shitty projects i made!!</div>
-  <section class="tabs">
-  <menu role="tablist" aria-label="Tabs Template">
-    <button role="tab" aria-controls="tab-A" aria-selected="true">My Projects</button>
-    <button role="tab" aria-controls="tab-B">My FRC Experience</button>
-    <button role="tab" aria-controls="tab-C">Work Experience</button>
-    <button role="tab" aria-controls="tab-D">Random bs</button>
-  </menu>
-  <article role="tabpanel" id="tab-A">
-    <h1>My Projects</h1>
-    <p>Here are some of my projects that I have made over the years. Some of them are still in development, while others are completed. Feel free to explore and check them out!</p>
-    <a href="https://github.com/speedslicer" target="_blank">GitHub profile</a>
-    <a href="https://github.com/orgs/Admanatine/repositories" target="_blank">Herz Compiler</a>
-    <a href="https://github.com/SpeedSlicer/JAB" target="_blank">JAB</a>
-    <a href="https://tuffclient.com/" target="_blank">Tuff Client</a>
-    <a href="https://github.com/SpeedSlicer/DittoRSS"> Ditto RSS Client </a>
-    <p>There's a ton more (starlike client, etc etc) but i don't want to list them all. Working on some cool stuff</p>
-  </article>
-    <article role="tabpanel" id="tab-B" hidden>
-        <h1>My FRC Experience</h1>
-        <p>I really really FREAKINg love FRC!!!</p>
-        <p>Outreach lead, soon-to-be programming lead????</p>
-        <a href="https://github.com/SpeedSlicer/ScoutingPredictor" target="_blank">Scouting Predictor</a>
-        <a href="https://github.com/FRC1640/2025-Code" target="_blank">2025 Code</a>
-        <a href="https://github.com/FRC1640/2026-Code" target="_blank">2026 Code</a>
-        <a href="https://github.com/SpeedSlicer/Team-Infomatic" target="_blank">Team Informatic thing (not maintained)</a>
-        <p>Also beta tested Rubik Pi 3 <3</p>
-    </article>
-  <article role="tabpanel" id="tab-C" hidden>
-    <h1>Work Experience</h1>
-    <p> Whyy? the next tab is so much cooler</p>
-    <p>I do have work experience. i worked at a internship at this ai company, Genzeon.</p>
-    <p> oh and i do a ton of outreach events :3 like a library event at Phoenixville where I organized a afternoon where Kids learned science, and uhh a outreach event at Asha Joythi Run. Im also a lay leader at my church. OH AND I PRESENTED at worlds on the behalf of Qualcomm for the rubik pi. Don't forget about that!</p>
-  </article>
-  <article role="tabpanel" id="tab-D" hidden>
-    <h1>Random bs</h1>
-    <p>Here are some random things that I have made or found interesting. Some of them are still in development, while others are completed. Feel free to explore and check them out!</p>
-    <a href="https://speedslicer.itch.io/" target="_blank">My Itch.io</a>
-    <a href="https://speedslicer.itch.io/i-fcking-hate-geese" target="_blank">I f*cking hate geese (10 hr game jam)</a>
-    <a href="https://speedslicer.itch.io/ips" target="_blank">IPS (TSA States)</a>
-    <a href="https://speedslicer.itch.io/bound-to-restore" target="_blank">Bound to Restore (TSA Regionals)</a>
-    <a href="https://github.com/SpeedSlicer/PolarCLIConvertor" target="_blank">PolarWorldFile Convertor</a>
-    <a href="https://github.com/SpeedSlicer/photonvision" target="_blank">photonvision with pull requests i love 🤤🤤🤤🤤</a>
-    <a href="https://github.com/SpeedSlicer/CustomFishingReloaded" target="_blank">Custom Fishing Plugin Fork</a>
-    <p>I also really like shadow slave :3</p>
-  </article>
-</section>
-      <img src="https://avatars.githubusercontent.com/u/143555953?s=96&v=4" alt="SM" width="96" height="96" />
-    <div role="tooltip">Working on a cool project :P!</div>
+<html lang="en-US">
 
-  </body>
-  <script>
-    // im a lazy
-    const tablists = document.querySelector('[role="tablist"]');
-    const tabs = tablists.querySelectorAll('[role="tab"]');
-    tabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        tabs.forEach(t => t.setAttribute('aria-selected', false));
-        tab.setAttribute('aria-selected', true);
-        const panels = document.querySelectorAll('[role="tabpanel"]');
-        panels.forEach(panel => panel.hidden = true);
-        const panel = document.getElementById(tab.getAttribute('aria-controls'));
-        panel.hidden = false;
-      });
-    });
-  </script>
+<head>
+  <title>Shaun Mathew's Homepage</title>
+  <meta charset="utf-8">
+  <meta name="description" content="Shaun Mathew's personal homepage">
+  <link href="index.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="index.js" defer></script>
+</head>
+
+<body>
+  <div class="introduction">
+    <h1>Hi! I'm Shaun Mathew</h1>
+    <p> I am a Student at the Downingtown STEM Academy, and I love building things! </p>
+  </div>
+  <div class="tabPick">
+    <button onclick="selectTab('projectsList')">My Projects List</button>
+    <button onclick="selectTab('favoritesList')">My Favorite Things List</button>
+  </div>
+  <div class="tab" id="projectsList">
+    <a href="https://github.com/SpeedSlicer/DittoRSS">Ditto RSS Client</a>
+    <a href="https://github.com/Admanatine/Herz">Herz Minecraft Package Manager</a>
+    <a href="https://github.com/SpeedSlicer/ScoutingPredictor">Scouting Predictor App</a>
+    <a href="https://tuffclient.com/">Tuff Client</a>
+    <a href="https://github.com/zumbiepig/Starlike-Client">Starlike Client</a>
+    <a href="https://github.com/SpeedSlicer2/System-Verilog-Testing">Hack CPU</a>
+    <a href="https://github.com/SpeedSlicer/JAB">Just Another Blade Dungeon Server Software</a>
+    <a href="https://speedslicer.itch.io/">Couple of bad games</a>
+    <a href="https://github.com/SpeedSlicer/PolarCLIConvertor/">Polar CLI Convertor</a>
+  </div>
+  <div class="tab" id="favoritesList" unselected>
+    <p>Favorite Food: <strawberries>Strawberries</strawberries></p>
+    <p>Favorite Color: <green> Green </green></p>
+    <p>Favorite thing to watch: <a href="https://www.youtube.com/user/SaturdayNightLive">
+      <img class="sentence-image"
+          src="https://upload.wikimedia.org/wikipedia/commons/4/46/Saturday_Night_Live_2024.svg" alt="SaturdayNightLive"></a></p>
+    <p>Favorite Person: Tanvi</p>
+  </div>
+</body>
+
 </html>
