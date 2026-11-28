@@ -1,6 +1,10 @@
 * {
     font-family: "Roboto", sans-serif;
 }
+body {
+    background-image: url("background.gif");
+    color: rgb(185, 185, 185);
+}
 .site-container {
     display: flex;
     flex-direction: column;
@@ -11,19 +15,20 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    width: 50vw;
+    width: 30vw;
     border: 0.1em;
     border-style: solid;
     border-radius: 20px;
-    background-color: azure;
-    height: 20vh;
+    background-color: rgb(25,26, 51);
+    color: rgb(255, 255, 255);
+    height: 16vh;
 }
 .linktree {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-left: 6.5vw;
+    width: 100%;
 }
 .tree-element {
     display: flex;
@@ -33,10 +38,11 @@
 .tree-element > a {
     margin-left: 1vw;
     text-decoration: none;
+    color: rgb(83, 206, 255);
 }
 .pfp {
     margin-left: 1vw;
-    height: 50%;
+    height: 70%;
 }
 .ball {
     display: flex;
@@ -47,7 +53,7 @@
     border: 0.1em;
     border-style: solid;
     border-radius: 20px;
-    background-color: azure;
+    background-color: rgb(32, 5, 50);
 }
 
 .tab {
@@ -62,7 +68,7 @@
     margin-bottom: 5vh;
     border-radius: 20px;
     height: 40vh;
-    background-color: white;
+    background-color: rgb(61, 41, 105);
 }
 
 .tabPick {
